@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore an auditable workflow for assessing residential property condition in Des Moines, Iowa.">
+  <title>Des Moines Property Condition Assessment</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6f4; color: #162b26; font: 1.05rem/1.6 system-ui, sans-serif; }
+    main { max-width: 66rem; margin: auto; padding: clamp(2rem, 7vw, 5rem) 1.25rem 3rem; }
+    header { max-width: 48rem; }
+    .eyebrow { color: #246350; font-size: .82rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { font-size: clamp(2.3rem, 6vw, 4.5rem); line-height: 1.05; letter-spacing: -.045em; margin: .3em 0; }
+    h2 { line-height: 1.2; }
+    a { color: #155d49; }
+    a:focus-visible { outline: 3px solid #9c4b12; outline-offset: 4px; }
+    .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 .75rem; }
+    .actions a { border: 1px solid #155d49; border-radius: .45rem; padding: .6rem 1rem; font-weight: 700; text-decoration: none; }
+    .actions .primary { background: #155d49; color: #fff; }
+    .note { color: #425a52; font-size: .94rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 2.5rem; }
+    section { background: #fff; border: 1px solid #cadbd2; border-radius: .7rem; padding: 1.25rem; }
+    section h2 { margin-top: 0; font-size: 1.2rem; }
+    section p { margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Research project · Des Moines, Iowa</p>
+      <h1>Des Moines Property Condition Assessment</h1>
+      <p>A research collaboration with the City of Des Moines explores how vision-language models can help monitor visible residential property conditions while keeping the evidence open to review.</p>
+      <nav class="actions" aria-label="Project links">
+        <a class="primary" href="https://huggingface.co/spaces/BGLab/des-moines-property-demo">Open the interactive demo</a>
+        <a href="https://github.com/baskargroup/des-moines-property-assessment">View the research code</a>
+      </nav>
+      <p class="note">The demo runs on Hugging Face. It may take a moment to wake up and makes no live model calls.</p>
+    </header>
+    <div class="cards">
+      <section>
+        <h2>Try a sample assessment</h2>
+        <p>Choose a sample photo and see the three models’ saved scores, explanations, and visible evidence.</p>
+      </section>
+      <section>
+        <h2>See how disagreement is handled</h2>
+        <p>Assessments are used for monitoring when all three models agree on the condition group. Cases without consensus go to human review.</p>
+      </section>
+      <section>
+        <h2>Explore the citywide map</h2>
+        <p>Browse results from 66,701 properties, summarized by census block group and grid cell. The public map does not show individual property locations.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
