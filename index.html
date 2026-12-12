@@ -5,77 +5,82 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore an auditable workflow for assessing residential property condition in Des Moines, Iowa.">
   <title>Auditable vision language model consensus for citywide property condition monitoring</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans:400,700|Noto+Sans:400,700&amp;display=swap">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
   <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #fff; color: #172c27; font: 1.05rem/1.65 system-ui, sans-serif; }
-    main { max-width: 66rem; margin: auto; padding: 0 1.25rem 3rem; }
-    header { text-align: center; padding: clamp(2.75rem, 8vw, 6rem) 0 2.5rem; }
-    .eyebrow { color: #246350; font-size: .82rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
-    h1 { max-width: 24ch; margin: .35em auto .55em; font-size: clamp(2rem, 5.7vw, 4.1rem); line-height: 1.08; letter-spacing: -.04em; text-wrap: balance; }
-    .authors { margin: .5rem auto; font-weight: 650; }
-    .affiliations { margin: .4rem auto; color: #425a52; font-size: .95rem; }
-    h2 { line-height: 1.2; }
-    a { color: #155d49; }
-    a:focus-visible { outline: 3px solid #9c4b12; outline-offset: 4px; }
-    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem; margin: 1.4rem 0 .65rem; }
-    .actions a, .actions span { border: 1px solid #155d49; border-radius: 2rem; padding: .5rem 1rem; font-weight: 700; text-decoration: none; }
-    .actions .primary { background: #155d49; color: #fff; }
-    .actions .pending { background: #f2f5f3; border-color: #cadbd2; color: #425a52; }
-    .note { color: #425a52; font-size: .94rem; }
-    .explainer { max-width: 52rem; margin: 0 auto 2.5rem; text-align: center; }
-    .explainer h2 { margin-bottom: .35rem; }
-    .explainer p { margin: .35rem 0 1rem; }
-    .explainer video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #172c27; border-radius: .75rem; }
-    .explainer .video-link { margin-top: .6rem; }
-    .workflow { background: #f2f7f4; border: 1px solid #d5e2da; border-radius: 1rem; padding: clamp(1rem, 4vw, 2rem); }
-    .workflow h2 { margin: 0 0 1rem; }
-    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .85rem; list-style: none; padding: 0; margin: 0; }
-    .steps li { background: #fff; border: 1px solid #d5e2da; border-radius: .65rem; padding: 1rem; }
-    .steps h3 { margin: 0; color: #155d49; font-size: 1.06rem; }
-    .steps p { margin: .4rem 0 0; font-size: .96rem; }
-    .abstract { max-width: 46rem; margin: 2.75rem auto; }
-    .abstract h2 { text-align: center; }
-    footer { border-top: 1px solid #d5e2da; padding-top: 1rem; text-align: center; }
+    body { font-family: 'Noto Sans', sans-serif; }
+    .publication-title, .publication-authors, .teaser { font-family: 'Google Sans', sans-serif; }
+    .publication-title { text-wrap: balance; }
+    .author-block { display: inline-block; }
+    .publication-links { margin: 1.25rem 0 .75rem; }
+    .publication-links .button { margin: .2rem; }
+    .teaser .hero-body { padding-top: 0; padding-bottom: 3rem; }
+    .teaser video { display: block; width: 100%; max-height: 70vh; background: #151515; border-radius: .5rem; }
+    .video-link { margin-top: .75rem; }
+    .workflow-step { height: 100%; }
+    a:focus-visible, video:focus-visible { outline: 3px solid #165faa; outline-offset: 4px; }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <p class="eyebrow">Des Moines Property Condition Assessment</p>
-      <h1>Auditable vision language model consensus for citywide property condition monitoring</h1>
-      <p class="authors">Hossein ZareMehrjerdi<sup>1,2</sup>, Aditya Balu<sup>2,3</sup>, Anuprit Minhas<sup>4,*</sup>, Baskar Ganapathysubramanian<sup>1,2,3,*</sup></p>
-      <p class="affiliations"><sup>1</sup> Electrical and Computer Engineering, Iowa State University · <sup>2</sup> Translational AI Center, Iowa State University<br>
-      <sup>3</sup> Mechanical Engineering, Iowa State University · <sup>4</sup> City of Des Moines, Development Services<br>
-      * Corresponding authors</p>
-      <nav class="actions" aria-label="Project links">
-        <span class="pending">arXiv preprint coming soon</span>
-        <a href="https://github.com/baskargroup/des-moines-property-assessment">Code</a>
-        <a class="primary" href="https://huggingface.co/spaces/BGLab/des-moines-property-demo">Interactive demo</a>
-      </nav>
-      <p class="note">The demo runs on Hugging Face. It may take a moment to wake up and makes no live model calls.</p>
+    <header class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h1 class="title is-1 is-size-2-mobile publication-title">Auditable vision language model consensus for citywide property condition monitoring</h1>
+          <p class="is-size-5 publication-authors">
+            <span class="author-block">Hossein ZareMehrjerdi<sup>1,2</sup>,</span>
+            <span class="author-block">Aditya Balu<sup>2,3</sup>,</span>
+            <span class="author-block">Anuprit Minhas<sup>4,*</sup>,</span>
+            <span class="author-block">Baskar Ganapathysubramanian<sup>1,2,3,*</sup></span>
+          </p>
+          <p class="publication-authors"><sup>1</sup> Electrical and Computer Engineering, Iowa State University · <sup>2</sup> Translational AI Center, Iowa State University<br>
+          <sup>3</sup> Mechanical Engineering, Iowa State University · <sup>4</sup> City of Des Moines, Development Services<br>
+          <small>* Corresponding authors</small></p>
+          <nav class="publication-links" aria-label="Project links">
+            <span class="button is-rounded is-light">arXiv preprint coming soon</span>
+            <a class="button is-rounded is-dark" href="https://github.com/baskargroup/des-moines-property-assessment">Code</a>
+            <a class="button is-rounded is-dark" href="https://huggingface.co/spaces/BGLab/des-moines-property-demo">Interactive demo</a>
+          </nav>
+          <p class="is-size-7">The Hugging Face demo may take a moment to wake up. It makes no live model calls.</p>
+        </div>
+      </div>
     </header>
-    <section class="explainer" aria-labelledby="explainer-title">
-      <h2 id="explainer-title">Watch the project explainer</h2>
-      <p class="note">An introduction to the Des Moines property condition assessment project.</p>
-      <video controls playsinline preload="metadata" aria-labelledby="explainer-title">
-        <source src="dsm-explainer-soft.mp4" type="video/mp4">
-      </video>
-      <p class="note video-link"><a href="dsm-explainer-soft.mp4">Open the video directly (MP4)</a></p>
+    <section class="hero teaser" aria-labelledby="explainer-title">
+      <div class="hero-body">
+        <div class="container is-max-desktop has-text-centered">
+          <h2 class="title is-4" id="explainer-title">Project explainer</h2>
+          <video controls playsinline preload="metadata" aria-labelledby="explainer-title">
+            <source src="dsm-explainer-soft.mp4" type="video/mp4">
+          </video>
+          <p class="is-size-7 video-link"><a href="dsm-explainer-soft.mp4">Open the video directly (MP4)</a></p>
+        </div>
+      </div>
     </section>
-    <section class="workflow" aria-labelledby="workflow-title">
-      <h2 id="workflow-title">How the workflow works</h2>
-      <ol class="steps">
-        <li><h3>1 · Assess independently</h3><p>Three vision-language models apply the City’s rubric to the same street-level photo. Each returns a score, visible evidence, and a rationale.</p></li>
-        <li><h3>2 · Check for consensus</h3><p>Use assessments for monitoring when all three models agree on the condition group. Route the remaining cases to staff review.</p></li>
-        <li><h3>3 · Map neighborhood patterns</h3><p>Explore citywide results by census block group or grid cell in the public demo, without showing individual property locations.</p></li>
-      </ol>
+    <section class="section hero is-light" aria-labelledby="abstract-title">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered" id="abstract-title">Abstract</h2>
+        <div class="content">
+          <p>Property-condition surveys guide urban inspection and investment but are costly to repeat. With the City of Des Moines, we developed a workflow in which three vision-language models independently apply the municipal rubric to street-level images. Staff can check the evidence each model cites against the image. The workflow accepts consensus assessments for monitoring and routes disagreements to human review.</p>
+          <p>On the held-out benchmark, the models agreed on the three-class label for 63.8% of images and matched expert labels on 80.3% of that subset. In the citywide application, the models agreed on 64.2% of 66,701 residential properties. Model scores aggregated to 181 census block groups correlated with the City’s 2022 survey scores (<i>r</i> = 0.73).</p>
+        </div>
+      </div>
     </section>
-    <section class="abstract" aria-labelledby="abstract-title">
-      <h2 id="abstract-title">Abstract</h2>
-      <p>Property-condition surveys guide urban inspection and investment but are costly to repeat. With the City of Des Moines, we developed a workflow in which three vision-language models independently apply the municipal rubric to street-level images. Staff can check the evidence each model cites against the image. The workflow accepts consensus assessments for monitoring and routes disagreements to human review.</p>
-      <p>On the held-out benchmark, the models agreed on the three-class label for 63.8% of images and matched expert labels on 80.3% of that subset. In the citywide application, the models agreed on 64.2% of 66,701 residential properties. Model scores aggregated to 181 census block groups correlated with the City’s 2022 survey scores (<i>r</i> = 0.73).</p>
+    <section class="section" aria-labelledby="workflow-title">
+      <div class="container is-max-desktop">
+        <h2 class="title is-3 has-text-centered" id="workflow-title">Workflow</h2>
+        <ol class="columns">
+          <li class="column"><div class="box workflow-step"><h3 class="title is-5">1 · Assess independently</h3><p>Three vision-language models apply the City’s rubric to the same street-level photo. Each returns a score, visible evidence, and a rationale.</p></div></li>
+          <li class="column"><div class="box workflow-step"><h3 class="title is-5">2 · Check for consensus</h3><p>Use assessments for monitoring when all three models agree on the condition group. Route the remaining cases to staff review.</p></div></li>
+          <li class="column"><div class="box workflow-step"><h3 class="title is-5">3 · Map neighborhood patterns</h3><p>Explore citywide results by census block group or grid cell in the public demo, without showing individual property locations.</p></div></li>
+        </ol>
+      </div>
     </section>
-    <footer class="note">Research collaboration between Iowa State University and the City of Des Moines</footer>
   </main>
+  <footer class="footer">
+    <div class="container is-max-desktop has-text-centered is-size-7">
+      <p>Research collaboration between Iowa State University and the City of Des Moines.</p>
+      <p>Page template: <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a>, adapted from <a href="https://nerfies.github.io/">Nerfies</a>. Template licensed under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+    </div>
+  </footer>
 </body>
 </html>
