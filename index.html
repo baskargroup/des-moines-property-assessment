@@ -22,6 +22,11 @@
     .actions .primary { background: #155d49; color: #fff; }
     .actions .pending { background: #f2f5f3; border-color: #cadbd2; color: #425a52; }
     .note { color: #425a52; font-size: .94rem; }
+    .explainer { max-width: 52rem; margin: 0 auto 2.5rem; text-align: center; }
+    .explainer h2 { margin-bottom: .35rem; }
+    .explainer p { margin: .35rem 0 1rem; }
+    .explainer video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #172c27; border-radius: .75rem; }
+    .explainer .video-link { margin-top: .6rem; }
     .workflow { background: #f2f7f4; border: 1px solid #d5e2da; border-radius: 1rem; padding: clamp(1rem, 4vw, 2rem); }
     .workflow h2 { margin: 0 0 1rem; }
     .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .85rem; list-style: none; padding: 0; margin: 0; }
@@ -49,6 +54,14 @@
       </nav>
       <p class="note">The demo runs on Hugging Face. It may take a moment to wake up and makes no live model calls.</p>
     </header>
+    <section class="explainer" aria-labelledby="explainer-title">
+      <h2 id="explainer-title">Watch the project explainer</h2>
+      <p class="note">An introduction to the Des Moines property condition assessment project.</p>
+      <video controls playsinline preload="metadata" aria-labelledby="explainer-title">
+        <source src="dsm-explainer-soft.mp4" type="video/mp4">
+      </video>
+      <p class="note video-link"><a href="dsm-explainer-soft.mp4">Open the video directly (MP4)</a></p>
+    </section>
     <section class="workflow" aria-labelledby="workflow-title">
       <h2 id="workflow-title">How the workflow works</h2>
       <ol class="steps">
